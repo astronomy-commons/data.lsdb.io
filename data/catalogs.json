@@ -301,7 +301,7 @@
     "catalogs": [
       "Pan-STARRS1 (detection)",
       "Pan-STARRS1 (forced mean object)",
-      "Pan-STARRS1 (objects)",
+      "Pan-STARRS1 (mean object)",
       "Pan-STARRS1 (stack object)"
     ]
   },
