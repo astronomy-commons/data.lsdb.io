@@ -1,0 +1,31 @@
+{
+  "id": "rubin_ppdb",
+  "label": "Rubin/PPDB",
+  "name": "Rubin Prompt Products Database (PPDB)",
+  "description": "Snapshot of the Rubin Prompt Products Database: DIA objects with their nested DIA sources and forced sources, converted to HATS.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/rubin_ppdb",
+    "point_density_map": "data/Rubin/PPDB/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Column descriptions",
+      "url": "https://sdm-schemas.lsst.io/ppdb.html"
+    }
+  ],
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ],
+  "metadata": {
+    "numRows": 5536740,
+    "numColumns": 96,
+    "numPartitions": 34,
+    "sizeOnDisk": "3.4 GiB",
+    "hatsBuilder": "hats-import v0.11.1.dev10+g2f02920a2, hats v0.11.1.dev20+geec0d2d1b"
+  }
+}
