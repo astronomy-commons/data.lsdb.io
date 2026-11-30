@@ -38,6 +38,8 @@ ln -s ../<catalog_name> <name>
 
 It is served at once. The catalog must be readable by everyone (directories `o+rx`, files `o+r`).
 
+Please make sure catalogs added under /catalogs are given group write permission to allow others to edit or move files as necessary.
+
 To give it a description in the listing at https://data.lsdb.io/hats/, add a line to `published/.htaccess`:
 
 ```
