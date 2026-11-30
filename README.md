@@ -38,7 +38,13 @@ ln -s ../<catalog_name> <name>
 
 It is served at once. The catalog must be readable by everyone (directories `o+rx`, files `o+r`).
 
-The description shown in the listing at https://data.lsdb.io/hats/ is an `AddDescription` line in [apache/httpd.conf](https://github.com/lincc-frameworks/middle-earth-lsdb/blob/main/apache/httpd.conf) in middle-earth-lsdb. See [its DEPLOY.md](https://github.com/lincc-frameworks/middle-earth-lsdb/blob/main/DEPLOY.md) for details, and for test catalogs under `/unstable/`.
+To give it a description in the listing at https://data.lsdb.io/hats/, add a line to `published/.htaccess`:
+
+```
+AddDescription "<description>" <name> <name>/
+```
+
+Then check that https://data.lsdb.io/hats/ still loads: a malformed line there breaks every URL under `/hats/`. See [DEPLOY.md in middle-earth-lsdb](https://github.com/lincc-frameworks/middle-earth-lsdb/blob/main/DEPLOY.md) for details, and for test catalogs under `/unstable/`.
 
 ## How to add / update a catalog
 
