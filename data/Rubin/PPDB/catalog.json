@@ -7,7 +7,7 @@
     "collection": "https://data.lsdb.io/hats/rubin_ppdb"
   },
   "other_urls": [
-    { "label": "Column descriptions", "url": "https://sdm-schemas.lsst.io/apdb.html" }
+    { "label": "Column descriptions", "url": "https://sdm-schemas.lsst.io/ppdb.html" }
   ],
   "badges": [{ "title": "US-West" }, { "title": "HTTP" }]
 }
