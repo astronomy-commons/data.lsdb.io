@@ -1,0 +1,13 @@
+{
+  "id": "rubin_ppdb",
+  "label": "Rubin/PPDB",
+  "name": "Prompt Products Database (PPDB)",
+  "description": "Snapshot of the Rubin Prompt Products Database: DIA objects with their nested DIA sources and forced sources, converted to HATS.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/rubin_ppdb"
+  },
+  "other_urls": [
+    { "label": "Column descriptions", "url": "https://sdm-schemas.lsst.io/apdb.html" }
+  ],
+  "badges": [{ "title": "US-West" }, { "title": "HTTP" }]
+}
