@@ -13,30 +13,32 @@ npm install       # install JS dependencies
 npm run start     # dev server at http://localhost:9000 with hot reload
 ```
 
-## Deployment to Epyc
+## Deployment
 
-Once a PR is approved and merged to `main`, rebuild and deploy:
+Publishing a GitHub release deploys the site. Once a PR is approved and merged to `main`:
+
+1. Go to [Releases → Draft a new release](https://github.com/astronomy-commons/data.lsdb.io/releases/new).
+2. Create a new tag on `main` (for example `v0.2.0`) and click **Generate release notes**.
+3. Click **Publish release**.
+
+The site is live a few minutes later, with no downtime. There is nothing to build or copy by hand.
+
+How it works: the release moves the `production` branch to the released commit ([release-to-production.yml](.github/workflows/release-to-production.yml)). The server checks that branch every minute, builds the site from it and switches over. A release marked as a pre-release is not deployed.
+
+To check which commit is live, open https://data.lsdb.io/VERSION. If a release does not show up, look at the [workflow runs](https://github.com/astronomy-commons/data.lsdb.io/actions/workflows/release-to-production.yml) first. The server side is described in [middle-earth-lsdb](https://github.com/lincc-frameworks/middle-earth-lsdb/blob/main/DEPLOY.md).
+
+## How to expose a catalog
+
+Catalogs are stored at `/astro/store/shire/hats/catalogs`. To serve one under `https://data.lsdb.io/hats/<name>`, link it from the `published` directory there, with a relative link:
 
 ```bash
-npm run build     # production build → dist/
-rsync -r --inplace --progress dist/ <username>@epyc.astro.washington.edu:/var/www/data.lsdb.io/html/
-cat scripts/post-deploy.sh | ssh <username>@epyc.astro.washington.edu "bash -s"
+cd /astro/store/shire/hats/catalogs/published
+ln -s ../<catalog_name> <name>
 ```
 
-## How to expose a catalog on Epyc
+It is served at once. The catalog must be readable by everyone (directories `o+rx`, files `o+r`).
 
-To serve a catalog hosted on epyc under `https://data.lsdb.io/hats/<name>`:
-
-```bash
-cd /var/www/data.lsdb.io/html/hats
-ln -s /epyc/data3/hats/catalogs/<catalog_name> <name>
-```
-
-Add a description to `/var/www/data.lsdb.io/html/hats/.htaccess`:
-
-```
-AddDescription "<description>" <name> <name>/
-```
+The description shown in the listing at https://data.lsdb.io/hats/ is an `AddDescription` line in [apache/httpd.conf](https://github.com/lincc-frameworks/middle-earth-lsdb/blob/main/apache/httpd.conf) in middle-earth-lsdb. See [its DEPLOY.md](https://github.com/lincc-frameworks/middle-earth-lsdb/blob/main/DEPLOY.md) for details, and for test catalogs under `/unstable/`.
 
 ## How to add / update a catalog
 
@@ -72,7 +74,7 @@ Run the Python scripts that update catalog metadata, skymaps, and website index.
 
 ### 3. Open a PR and deploy
 
-Push your changes and open a pull request. Once approved and merged, follow the deployment steps above.
+Push your changes and open a pull request. Once approved and merged, publish a release as described in [Deployment](#deployment).
 
 ## Code quality
 
