@@ -21,6 +21,12 @@
       "title": "HTTP"
     }
   ],
+  "notes": [
+    {
+      "title": "Public data",
+      "content": "These are public data. No Rubin data rights are needed to access or use them."
+    }
+  ],
   "metadata": {
     "numRows": 5536740,
     "numColumns": 96,
