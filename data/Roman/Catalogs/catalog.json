@@ -1,0 +1,28 @@
+{
+  "id": "roman_catalogs",
+  "label": "Roman/Catalogs",
+  "name": "Nancy Grace Roman Space Telescope Catalogs",
+  "description": "The Nancy Grace Roman Space Telescope is a NASA wide-field near-infrared survey mission, launched on 30 August 2026. The first Roman data are released on 8 December 2026. STScI distributes Roman data through MAST. This page is a placeholder for HATS versions of Roman source catalogs.",
+  "skip_connectivity_check": "Placeholder: no HATS catalog published yet",
+  "other_urls": [
+    {
+      "label": "Mission page (NASA)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/"
+    },
+    {
+      "label": "Roman data at MAST",
+      "url": "https://archive.stsci.edu/missions-and-data/roman"
+    },
+    {
+      "label": "Roman documentation (STScI)",
+      "url": "https://roman-docs.stsci.edu/"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Coming soon",
+      "content": "<p>No HATS version of a Roman catalog is available yet. STScI plans two kinds of Roman source catalogs:</p><table><thead><tr><th>Product</th><th>Content</th><th>Timing (STScI)</th></tr></thead><tbody><tr><td>Prompt catalogs</td><td>Single-band, single-visit, one file per sky cell; replaced on reprocessing</td><td>About 7 days after the observations</td></tr><tr><td>Data-release catalogs</td><td>Multi-band, forced photometry, photometric redshifts</td><td>About 6 months after a survey's observations are complete</td></tr></tbody></table><p>We will list HATS versions here as Roman catalogs become public.</p>",
+      "type": "info"
+    }
+  ]
+}

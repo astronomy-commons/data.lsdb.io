@@ -196,6 +196,12 @@
     ]
   },
   {
+    "label": "Roman",
+    "catalogs": [
+      "Catalogs"
+    ]
+  },
+  {
     "label": "Rubin",
     "catalogs": [
       "Alert Archive",
