@@ -2,19 +2,41 @@
   "id": "gaia_dr4_sources",
   "label": "Gaia/Gaia DR4/Sources",
   "name": "Gaia DR4 Sources",
-  "description": "Gaia Data Release 4 is the fourth data release of the European Space Agency (ESA) Gaia mission. It is released on 2 December 2026, 12:00 CET. This page is for the source tables. LINCC Frameworks will convert Gaia DR4 to HATS in three stages: sources, then lightcurves, then spectra.",
-  "skip_connectivity_check": "Placeholder: no HATS catalog published yet",
+  "description": "Gaia Data Release 4 (GAIA_SOURCE table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 2,000,033,276 sources with positions at epoch J2017.5, parallaxes, proper motions, G, BP and RP photometry and radial velocities: all 123 columns of the ESA table. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4",
+    "point_density_map": "data/Gaia/Gaia_DR4/Sources/point_density.webp"
+  },
   "other_urls": [
     {
       "label": "Official release",
       "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html"
     }
   ],
   "notes": [
     {
-      "title": "Coming soon",
-      "content": "<p>The HATS version is not available yet. Sources are imported first, before lightcurves and spectra. We will import these ESA tables:</p><table><thead><tr><th>ESA tables</th><th>Rows</th><th>ESA size</th></tr></thead><tbody><tr><td><code>gaia_source</code></td><td>2.00B</td><td>586 GB</td></tr><tr><td><code>all_source_astrometry</code>, <code>_photometry</code>, <code>_flags</code></td><td>2.79B</td><td>1.4 TB</td></tr><tr><td><code>dr3_neighbourhood</code> (DR3 to DR4 id map)</td><td>2.45B</td><td>29 GB</td></tr></tbody></table><p>Expected availability:</p><table><thead><tr><th>Location</th><th>Expected</th></tr></thead><tbody><tr><td>data.lsdb.io (US-West, HTTP)</td><td>2 December 2026</td></tr><tr><td>STScI S3 bucket (US-East)</td><td>early January 2027</td></tr></tbody></table><p>Catalogs appear as each import finishes, sources first.</p>",
-      "type": "info"
+      "title": "Work in progress",
+      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
+      "type": "warning"
+    }
+  ],
+  "metadata": {
+    "numRows": 2000033276,
+    "numColumns": 123,
+    "numPartitions": 2406,
+    "sizeOnDisk": "495.6 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
     }
   ]
 }
