@@ -33,6 +33,7 @@ GROUP_CATALOG_ORDER = {
     ],
     "Gaia/Gaia DR4": [
         "Sources",
+        "All-source RVS",
         "Lightcurves",
         "Spectra",
     ],
