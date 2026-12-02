@@ -154,7 +154,8 @@
           "Sources",
           "All-source RVS",
           "Lightcurves",
-          "Spectra"
+          "Spectra",
+          "All-source"
         ]
       }
     ]
