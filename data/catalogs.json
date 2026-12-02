@@ -155,7 +155,8 @@
           "All-source RVS",
           "Lightcurves",
           "Spectra",
-          "All-source"
+          "All-source",
+          "RVS mean spectra"
         ]
       }
     ]
