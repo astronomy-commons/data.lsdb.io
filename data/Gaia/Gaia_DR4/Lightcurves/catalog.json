@@ -2,7 +2,7 @@
   "id": "gaia_dr4_lightcurves",
   "label": "Gaia/Gaia DR4/Lightcurves",
   "name": "Gaia DR4 Lightcurves",
-  "description": "Gaia Data Release 4 is the fourth data release of the European Space Agency (ESA) Gaia mission. It is released on 2 December 2026, 12:00 CET. This page is for the lightcurves (epoch photometry). LINCC Frameworks will convert Gaia DR4 to HATS in three stages: sources, then lightcurves, then spectra.",
+  "description": "Gaia Data Release 4 is the fourth data release of the European Space Agency (ESA) Gaia mission, released on 2 December 2026. This page is for the lightcurves (epoch photometry). LINCC Frameworks is converting Gaia DR4 to HATS; each catalog is added when its import and checks finish.",
   "skip_connectivity_check": "Placeholder: no HATS catalog published yet",
   "other_urls": [
     {
@@ -13,7 +13,7 @@
   "notes": [
     {
       "title": "Coming soon",
-      "content": "<p>The HATS version is not available yet. Lightcurves are imported second, after sources and before spectra. We will import these ESA tables:</p><table><thead><tr><th>ESA tables</th><th>Rows</th><th>ESA size</th></tr></thead><tbody><tr><td><code>epoch_photometry</code>, nested per source</td><td>121.8B transits</td><td>7.2 TB</td></tr></tbody></table><p>Expected availability:</p><table><thead><tr><th>Location</th><th>Expected</th></tr></thead><tbody><tr><td>data.lsdb.io (US-West, HTTP)</td><td>3 December 2026</td></tr><tr><td>STScI S3 bucket (US-East)</td><td>early January 2027</td></tr></tbody></table><p>Catalogs appear as each import finishes, sources first.</p>",
+      "content": "<p>The HATS version is not available yet. The import is running. We will provide:</p><table><thead><tr><th>HATS catalog</th><th>From the ESA table</th><th>Rows</th><th>ESA size</th></tr></thead><tbody><tr><td><code>gaia_dr4_epoch_photometry</code></td><td><code>epoch_photometry</code></td><td>2,751,275,248 sources (121.8B transits)</td><td>7.1 TB</td></tr></tbody></table><p>The catalog has one row per source. The transits of a source are in the nested column <code>lightcurve</code>, which holds the per-transit columns of the ESA table. <code>ra</code> and <code>dec</code> are copied from <code>all_source_astrometry</code> by <code>source_id</code>. The table covers the all-source list, so it also has sources that are not in <code>gaia_source</code>. There is an index on <code>source_id</code>.</p><p>Expected availability (estimates from the running import):</p><table><thead><tr><th>Location</th><th>Expected</th></tr></thead><tbody><tr><td>data.lsdb.io (US-West, HTTP)</td><td>Friday 4 December 2026, about 10:00 PST (18:00 UTC)</td></tr><tr><td>STScI S3 bucket (US-East)</td><td>early January 2027</td></tr></tbody></table>",
       "type": "info"
     }
   ]

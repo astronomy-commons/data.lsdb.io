@@ -2,7 +2,7 @@
   "id": "gaia_dr4_spectra",
   "label": "Gaia/Gaia DR4/Spectra",
   "name": "Gaia DR4 Spectra",
-  "description": "Gaia Data Release 4 is the fourth data release of the European Space Agency (ESA) Gaia mission. It is released on 2 December 2026, 12:00 CET. This page is for the mean spectra. LINCC Frameworks will convert Gaia DR4 to HATS in three stages: sources, then lightcurves, then spectra.",
+  "description": "Gaia Data Release 4 is the fourth data release of the European Space Agency (ESA) Gaia mission, released on 2 December 2026. This page is for the mean spectra. LINCC Frameworks is converting Gaia DR4 to HATS; each catalog is added when its import and checks finish.",
   "skip_connectivity_check": "Placeholder: no HATS catalog published yet",
   "other_urls": [
     {
@@ -13,7 +13,7 @@
   "notes": [
     {
       "title": "Coming soon",
-      "content": "<p>The HATS version is not available yet. Spectra are imported third, after sources and lightcurves. We will import these ESA tables:</p><table><thead><tr><th>ESA tables</th><th>Rows</th><th>ESA size</th></tr></thead><tbody><tr><td><code>xp_continuous_mean_spectrum</code></td><td>1.8B</td><td>22 TB</td></tr><tr><td><code>rvs_mean_spectrum</code></td><td></td><td></td></tr></tbody></table><p>Expected availability:</p><table><thead><tr><th>Location</th><th>Expected</th></tr></thead><tbody><tr><td>data.lsdb.io (US-West, HTTP)</td><td>7 December 2026</td></tr></tbody></table><p>Catalogs appear as each import finishes, sources first.</p>",
+      "content": "<p>The HATS versions are not available yet. The imports are running. We will provide three catalogs:</p><table><thead><tr><th>HATS catalog</th><th>From the ESA table</th><th>Rows</th><th>Size</th></tr></thead><tbody><tr><td><code>gaia_dr4_rvs_mean_spectrum</code></td><td><code>rvs_mean_spectrum</code></td><td>250,022,127</td><td>1.8 TB (ESA)</td></tr><tr><td><code>gaia_dr4_xp_continuous_mean_spectrum</code></td><td><code>xp_continuous_mean_spectrum</code>, all columns except the two correlation columns</td><td>1.8B</td><td>about 2 TB (HATS)</td></tr><tr><td><code>gaia_dr4_xp_continuous_mean_spectrum_correlations</code></td><td><code>xp_continuous_mean_spectrum</code>, the columns <code>bp_coefficient_correlations</code> and <code>rp_coefficient_correlations</code></td><td>1.8B</td><td>about 17 TB (HATS)</td></tr></tbody></table><p>Each catalog has one row per source. <code>ra</code> and <code>dec</code> are copied from <code>all_source_astrometry</code> by <code>source_id</code>, and each catalog has an index on <code>source_id</code>. The ESA table <code>xp_continuous_mean_spectrum</code> (21 TB) is split in two because the two correlation columns are about 90% of its bytes. Join the two catalogs on <code>source_id</code> when you need the correlations, for example for GaiaXPy.</p><p>Expected availability on data.lsdb.io (US-West, HTTP), estimates from the running imports:</p><table><thead><tr><th>Catalog</th><th>Expected</th></tr></thead><tbody><tr><td><code>gaia_dr4_rvs_mean_spectrum</code></td><td>Wednesday 2 December 2026, about 18:00 PST (02:00 UTC on 3 December)</td></tr><tr><td><code>gaia_dr4_xp_continuous_mean_spectrum</code></td><td>Thursday 3 December 2026, about 10:00 PST (18:00 UTC)</td></tr><tr><td><code>gaia_dr4_xp_continuous_mean_spectrum_correlations</code></td><td>Friday 4 December 2026, about 10:00 PST (18:00 UTC)</td></tr></tbody></table>",
       "type": "info"
     }
   ]
