@@ -1,0 +1,43 @@
+{
+  "id": "gaia_dr4_all_source",
+  "label": "Gaia/Gaia DR4/All-source",
+  "name": "Gaia DR4 All-source",
+  "description": "Gaia Data Release 4 all-source tables (ALL_SOURCE_ASTROMETRY, ALL_SOURCE_PHOTOMETRY and ALL_SOURCE_FLAGS) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026, merged into one row per source by source_id. It has 2,793,009,568 sources with 230 columns: astrometry, G, BP and RP photometry with per-band statistics, and flags. The column in_gaia_source marks the sources that are also in gaia_source; quality_flag, spurious_class and unreliable_astrometry are ESA's quality columns. Columns shared by the three tables are kept once; raw_g_mean_mag of all_source_photometry is named phot_raw_g_mean_mag. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_all_source",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_all_source",
+    "point_density_map": "data/Gaia/Gaia_DR4/All-source/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_all--source_catalogues/"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
+      "type": "warning"
+    }
+  ],
+  "metadata": {
+    "numRows": 2793009568,
+    "numColumns": 230,
+    "numPartitions": 4314,
+    "sizeOnDisk": "1.1 TiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}
