@@ -24,11 +24,7 @@ export default function App() {
         <Route
           path='/*'
           element={
-            <CatalogPage
-              catalogs={catalogIndex}
-              basePath='/'
-              defaultHash='Rubin/DP2/object_collection'
-            />
+            <CatalogPage catalogs={catalogIndex} basePath='/' defaultHash='Gaia/Gaia_DR4/Sources' />
           }
         />
       </Routes>
