@@ -152,6 +152,7 @@
         "label": "Gaia DR4",
         "catalogs": [
           "Sources",
+          "All-source RVS",
           "Lightcurves",
           "Spectra"
         ]
