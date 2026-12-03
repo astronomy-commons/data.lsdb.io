@@ -1,0 +1,43 @@
+{
+  "id": "gaia_dr4_vari_classifier_result",
+  "label": "Gaia/Gaia DR4/Variability classifier",
+  "name": "Gaia DR4 Variability classifier",
+  "description": "Gaia Data Release 4 supervised variability classification results (VARI_CLASSIFIER_RESULT table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 315,099,329 rows for 277,756,221 sources: one row per source and classifier (classifier_name: Ovr, Multiclass, OvrCv or MulticlassCv), with the best class, its probability and one probability column per class: all 54 columns of the ESA table. A source has up to four rows; source_id and classifier_name together identify a row. The table covers the all-source list, so some of its sources are not in gaia_source. ra and dec were copied from all_source_astrometry by source_id. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_vari_classifier_result",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_vari_classifier_result",
+    "point_density_map": "data/Gaia/Gaia_DR4/Variability_classifier/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_classifier_result.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
+      "type": "warning"
+    }
+  ],
+  "metadata": {
+    "numRows": 315099329,
+    "numColumns": 56,
+    "numPartitions": 195,
+    "sizeOnDisk": "33.8 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}
