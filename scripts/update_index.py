@@ -34,10 +34,10 @@ GROUP_CATALOG_ORDER = {
     "Gaia/Gaia DR4": [
         "Sources",
         "All-source RVS",
-        "Lightcurves",
-        "RVS mean spectra",
-        "XP mean spectra",
-        "XP mean spectra correlations",
+        "Epoch photometry",
+        "RVS mean spectrum",
+        "XP continuous mean spectrum",
+        "XP continuous mean spectrum correlations",
     ],
 }
 
