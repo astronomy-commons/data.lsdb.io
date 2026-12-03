@@ -1,12 +1,12 @@
 {
-  "id": "gaia_dr4_lightcurves",
-  "label": "Gaia/Gaia DR4/Lightcurves",
-  "name": "Gaia DR4 Lightcurves",
+  "id": "gaia_dr4_epoch_photometry",
+  "label": "Gaia/Gaia DR4/Epoch photometry",
+  "name": "Gaia DR4 Epoch photometry",
   "description": "Gaia Data Release 4 epoch photometry (EPOCH_PHOTOMETRY table: G, BP and RP photometry of every transit) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. The ESA table has one row per transit (121,845,163,512 rows). Here it is regrouped into one row per source: 2,751,275,248 sources with source_id, ra, dec and the nested column lightcurve, which holds one entry per transit with every other column of the ESA table (34 sub-columns). The fixed-length arrays phot_ccd_proc_flags (12 elements) and xp_ccd_info_flags (2 elements) are written element by element as phot_ccd_proc_flags_0 to phot_ccd_proc_flags_11, xp_ccd_info_flags_0 and xp_ccd_info_flags_1. The table covers the all-source list, so some of its sources are not in gaia_source. ra and dec were copied from all_source_astrometry by source_id. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/gaia_dr4_epoch_photometry",
     "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_epoch_photometry",
-    "point_density_map": "data/Gaia/Gaia_DR4/Lightcurves/point_density.webp"
+    "point_density_map": "data/Gaia/Gaia_DR4/Epoch_photometry/point_density.webp"
   },
   "other_urls": [
     {
