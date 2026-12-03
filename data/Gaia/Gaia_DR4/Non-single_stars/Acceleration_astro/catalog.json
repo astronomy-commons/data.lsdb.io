@@ -1,0 +1,47 @@
+{
+  "id": "gaia_dr4_nss_acceleration_astro",
+  "label": "Gaia/Gaia DR4/Non-single stars/Acceleration astro",
+  "name": "Gaia DR4 Acceleration astro",
+  "description": "Gaia Data Release 4 non-single-star acceleration solutions (NSS_ACCELERATION_ASTRO table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026: astrometric models for sources whose proper motion is not linear and is fitted with an acceleration. It has 3,372,835 rows, one per source. The 6,888 rows of the NSS_ACCELERATION_ASTRO_SUPP table, which ESA published separately as missing from the main table, are included and marked by in_supp_table = true. Partitioned on the ra and dec of the solution. All 62 columns of the ESA table are kept. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_nss_acceleration_astro",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_nss_acceleration_astro",
+    "point_density_map": "data/Gaia/Gaia_DR4/Non-single_stars/Acceleration_astro/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_acceleration_astro.html"
+    },
+    {
+      "label": "Column descriptions (supp table)",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_acceleration_astro_supp.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "type": "warning",
+      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
+    }
+  ],
+  "metadata": {
+    "numRows": 3372835,
+    "numColumns": 63,
+    "numPartitions": 24,
+    "sizeOnDisk": "973.1 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gaia_dr4_nss_two_body_orbit",
+  "label": "Gaia/Gaia DR4/Non-single stars/Two-body orbit",
+  "name": "Gaia DR4 Two-body orbit",
+  "description": "Gaia Data Release 4 non-single-star orbital solutions (NSS_TWO_BODY_ORBIT table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026: astrometric, spectroscopic and eclipsing binaries and combinations of these. It has 5,938,714 rows for 5,695,219 sources: one row per source and solution type; source_id and solution_type together identify a row. The 37,603 rows of the NSS_TWO_BODY_ORBIT_SUPP table, which ESA published separately as missing from the main table, are included and marked by in_supp_table = true. ESA's ra and dec are null for the 1,562,001 solutions without an astrometric fit (EclipsingBinary, SB1, SB2 and others), so the catalog is partitioned on ra_source and dec_source: the position of each source, copied from all_source_astrometry for every row. All 114 columns of the ESA table are kept. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_nss_two_body_orbit",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_nss_two_body_orbit",
+    "point_density_map": "data/Gaia/Gaia_DR4/Non-single_stars/Two-body_orbit/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_two_body_orbit.html"
+    },
+    {
+      "label": "Column descriptions (supp table)",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_two_body_orbit_supp.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "type": "warning",
+      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
+    }
+  ],
+  "metadata": {
+    "numRows": 5938714,
+    "numColumns": 117,
+    "numPartitions": 12,
+    "sizeOnDisk": "2.1 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}

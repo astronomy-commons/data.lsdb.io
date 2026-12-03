@@ -158,6 +158,27 @@
           "XP continuous mean spectrum",
           "XP continuous mean spectrum correlations",
           "All-source",
+          {
+            "label": "Non-single stars",
+            "catalogs": [
+              "Acceleration astro",
+              "Masses",
+              "Multiple orbits",
+              "Multiplicity",
+              "Non-linear spectro",
+              "Optical pair",
+              "Resolved pair",
+              "Two-body orbit",
+              "VIM FL"
+            ]
+          },
+          {
+            "label": "Solar system",
+            "catalogs": [
+              "SSO observation",
+              "SSO XP epoch spectrum"
+            ]
+          },
           "Vari classifier result"
         ]
       }
