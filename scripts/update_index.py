@@ -35,7 +35,9 @@ GROUP_CATALOG_ORDER = {
         "Sources",
         "All-source RVS",
         "Lightcurves",
-        "Spectra",
+        "RVS mean spectra",
+        "XP mean spectra",
+        "XP mean spectra correlations",
     ],
 }
 

@@ -1,0 +1,43 @@
+{
+  "id": "gaia_dr4_xp_continuous_mean_spectrum",
+  "label": "Gaia/Gaia DR4/XP mean spectra",
+  "name": "Gaia DR4 XP mean spectra",
+  "description": "Gaia Data Release 4 BP/RP (XP) continuous mean spectra (XP_CONTINUOUS_MEAN_SPECTRUM table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 1,824,229,813 sources, one row per source. Each BP and RP spectrum is given as the coefficients of a basis-function expansion (bp_coefficients with 51 elements, rp_coefficients with 55) with their errors; the other columns describe the fit. The two coefficient correlation columns, bp_coefficient_correlations and rp_coefficient_correlations, are about 90 % of the table's size and are in the separate collection gaia_dr4_xp_continuous_mean_spectrum_correlations. GaiaXPy needs both, so join the two collections on source_id to use it. ra and dec were copied from all_source_astrometry by source_id. The table covers the all-source list, so some of its sources are not in gaia_source. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_xp_continuous_mean_spectrum",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_xp_continuous_mean_spectrum",
+    "point_density_map": "data/Gaia/Gaia_DR4/XP_mean_spectra/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_xp_continuous_mean_spectrum.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
+      "type": "warning"
+    }
+  ],
+  "metadata": {
+    "numRows": 1824229813,
+    "numColumns": 27,
+    "numPartitions": 9228,
+    "sizeOnDisk": "1.9 TiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}
