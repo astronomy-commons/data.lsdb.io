@@ -154,9 +154,10 @@
           "Sources",
           "All-source RVS",
           "Lightcurves",
-          "Spectra",
-          "All-source",
           "RVS mean spectra",
+          "XP mean spectra",
+          "XP mean spectra correlations",
+          "All-source",
           "Variability classifier"
         ]
       }
