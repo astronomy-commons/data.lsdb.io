@@ -156,7 +156,8 @@
           "Lightcurves",
           "Spectra",
           "All-source",
-          "RVS mean spectra"
+          "RVS mean spectra",
+          "Variability classifier"
         ]
       }
     ]
