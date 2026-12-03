@@ -1,0 +1,47 @@
+{
+  "id": "gaia_dr4_nss_multiple_orbits",
+  "label": "Gaia/Gaia DR4/Non-single stars/Multiple orbits",
+  "name": "Gaia DR4 Multiple orbits",
+  "description": "Gaia Data Release 4 non-single-star solutions with more than two bodies (NSS_MULTIPLE_ORBITS table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 17,834 rows for 17,592 sources: one row per source and solution type; source_id and solution_type together identify a row. The 1,153 rows of the NSS_MULTIPLE_ORBITS_SUPP table, which ESA published separately as missing from the main table, are included and marked by in_supp_table = true. ESA's ra and dec are null for 2,863 solutions without an astrometric fit, so the catalog is partitioned on ra_source and dec_source: the position of each source, copied from all_source_astrometry for every row. All 121 columns of the ESA table are kept. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_nss_multiple_orbits",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_nss_multiple_orbits",
+    "point_density_map": "data/Gaia/Gaia_DR4/Non-single_stars/Multiple_orbits/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_multiple_orbits.html"
+    },
+    {
+      "label": "Column descriptions (supp table)",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_multiple_orbits_supp.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "type": "warning",
+      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
+    }
+  ],
+  "metadata": {
+    "numRows": 17834,
+    "numColumns": 124,
+    "numPartitions": 12,
+    "sizeOnDisk": "16.3 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gaia_dr4_nss_masses",
+  "label": "Gaia/Gaia DR4/Non-single stars/Masses",
+  "name": "Gaia DR4 Masses",
+  "description": "Gaia Data Release 4 masses derived from the non-single-star orbital solutions (NSS_MASSES table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026: primary and secondary masses with their bounds, the flux ratio, the combination method and the reference of the primary mass. It has 4,357,662 rows for 4,318,527 sources; source_id, solution_id, combination_method and m1_ref together identify a row (m1_ref can be null). The 34,362 rows of the NSS_MASSES_SUPP table, which ESA published separately as missing from the main table, are included and marked by in_supp_table = true. The table has no coordinates: ra and dec of source_id were copied from all_source_astrometry. All 17 columns of the ESA table are kept. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_nss_masses",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_nss_masses",
+    "point_density_map": "data/Gaia/Gaia_DR4/Non-single_stars/Masses/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_masses.html"
+    },
+    {
+      "label": "Column descriptions (supp table)",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_masses_supp.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "type": "warning",
+      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
+    }
+  ],
+  "metadata": {
+    "numRows": 4357662,
+    "numColumns": 20,
+    "numPartitions": 12,
+    "sizeOnDisk": "200.2 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}
