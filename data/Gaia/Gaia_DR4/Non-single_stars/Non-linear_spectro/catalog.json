@@ -2,7 +2,7 @@
   "id": "gaia_dr4_nss_non_linear_spectro",
   "label": "Gaia/Gaia DR4/Non-single stars/Non-linear spectro",
   "name": "Gaia DR4 Non-linear spectro",
-  "description": "Gaia Data Release 4 non-single-star solutions for spectroscopic binaries compatible with a radial-velocity trend (NSS_NON_LINEAR_SPECTRO table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 79,653 rows, one per source. The table has no coordinates: ra and dec of source_id were copied from all_source_astrometry. All 42 columns of the ESA table are kept. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "description": "Gaia Data Release 4 non-single-star solutions for spectroscopic binaries compatible with a radial-velocity trend (NSS_NON_LINEAR_SPECTRO table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 79,653 rows, one per source. The input ESA table has no coordinate columns. This HATS catalog adds ra and dec: the position of source_id, copied from all_source_astrometry. All 42 columns of the ESA table are kept. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/gaia_dr4_nss_non_linear_spectro",
     "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_nss_non_linear_spectro",
