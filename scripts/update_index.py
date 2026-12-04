@@ -39,6 +39,10 @@ GROUP_CATALOG_ORDER = {
         "XP continuous mean spectrum",
         "XP continuous mean spectrum correlations",
     ],
+    "Gaia/Gaia DR4/Variability": [
+        "Vari summary",
+        "Vari classifier result",
+    ],
 }
 
 RUBIN_GROUPS = {"DP1", "DP2", "PPDB"}

@@ -158,6 +158,7 @@
           "XP continuous mean spectrum",
           "XP continuous mean spectrum correlations",
           "All-source",
+          "DR3 neighbourhood",
           {
             "label": "Non-single stars",
             "catalogs": [
@@ -179,7 +180,13 @@
               "SSO XP epoch spectrum"
             ]
           },
-          "Vari classifier result"
+          {
+            "label": "Variability",
+            "catalogs": [
+              "Vari summary",
+              "Vari classifier result"
+            ]
+          }
         ]
       }
     ]

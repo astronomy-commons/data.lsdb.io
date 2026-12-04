@@ -1,0 +1,48 @@
+{
+  "id": "gaia_dr4_dr3_neighbourhood",
+  "label": "Gaia/Gaia DR4/DR3 neighbourhood",
+  "name": "Gaia DR4 DR3 neighbourhood",
+  "description": "Gaia Data Release 4 cross-match of DR4 sources with Gaia E/DR3 sources (DR3_NEIGHBOURHOOD table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026: for each DR4 source, every E/DR3 source within 2 arcsec, with the angular distance (the DR4 position propagated to the E/DR3 epoch J2016.0 with the DR4 proper motion when there is one), the G magnitude difference (DR4 minus E/DR3) and probable_match (angular distance below 60 mas and magnitude difference between -0.25 and 0.35). It has 2,448,832,159 rows for 1,913,311,827 DR4 sources: one or more rows per source; source_id and dr3_source_id together identify a row. The table has no coordinates: ra and dec of source_id were copied from gaia_source, which ESA built the table from (all_source_astrometry lacks the crowded-field sources). All 6 columns of the ESA table are kept. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and indexes on source_id and dr3_source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_dr3_neighbourhood",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_dr3_neighbourhood",
+    "point_density_map": "data/Gaia/Gaia_DR4/DR3_neighbourhood/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_cross_match/ssec_dm_dr3_neighbourhood.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Work in progress",
+      "type": "warning",
+      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
+    },
+    {
+      "title": "Known issue (ESA)",
+      "type": "info",
+      "content": "ESA reports that fewer than 20 sources whose large proper motion is missing in DR4 have no match in this table, because their DR4 position could not be propagated to the E/DR3 epoch; among them is omicron2 Eridani B (DR4 source_id 3195919254111315712). See https://www.cosmos.esa.int/web/gaia/dr4-known-issues#MissingPMParallax."
+    }
+  ],
+  "metadata": {
+    "numRows": 2448832159,
+    "numColumns": 8,
+    "numPartitions": 309,
+    "sizeOnDisk": "53.7 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}
