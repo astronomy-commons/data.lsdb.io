@@ -10,10 +10,10 @@
   },
   "metadata": {
     "numRows": 2500247752,
-    "numColumns": 120,
+    "numColumns": 117,
     "numPartitions": 2129,
-    "sizeOnDisk": "835.2 GiB",
-    "hatsBuilder": "hats-import v0.7.1 reimport hats-import v0.4.4"
+    "sizeOnDisk": "502.8 GiB",
+    "hatsBuilder": "hats-import v0.11.2.dev1+g871ca33fa, hats v0.11.1"
   },
   "other_urls": [
     {

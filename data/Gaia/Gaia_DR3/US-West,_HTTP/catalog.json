@@ -23,11 +23,11 @@
     }
   ],
   "metadata": {
-    "numRows": 1812731847,
+    "numRows": 1811709771,
     "numColumns": 152,
     "numPartitions": 2016,
-    "sizeOnDisk": "712.8 GiB",
-    "hatsBuilder": "hats-import v0.6.0"
+    "sizeOnDisk": "457.4 GiB",
+    "hatsBuilder": "hats-import v0.11.2.dev1+g871ca33fa, hats v0.11.1"
   },
   "badges": [
     {
