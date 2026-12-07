@@ -11,9 +11,9 @@
   "metadata": {
     "numRows": 1727987580,
     "numColumns": 125,
-    "numPartitions": 1578,
-    "sizeOnDisk": "396.6 GiB",
-    "hatsBuilder": "hats-import v0.7.1.dev4+g91d6b7dc5, hats v0.7.1"
+    "numPartitions": 1920,
+    "sizeOnDisk": "332.0 GiB",
+    "hatsBuilder": "hats-import v0.11.2.dev1+g871ca33fa, hats v0.11.1"
   },
   "other_urls": [
     {
