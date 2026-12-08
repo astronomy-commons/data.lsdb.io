@@ -33,6 +33,11 @@
       "title": "One row per detection",
       "content": "Visit, skycell, filter and observation time (MJD) are added from the file metadata. There is no global source id: (visit, skycell, label) identifies a row. Sources in overlapping skycells or in several visits appear more than once.",
       "type": "info"
+    },
+    {
+      "title": "Lookup by visit",
+      "content": "The collection has an index table on visit: catalog.id_search(values={\"visit\": \"v02025001001024\"}) reads only the partitions that hold that visit (1 to 4 of 66).",
+      "type": "info"
     }
   ],
   "metadata": {
