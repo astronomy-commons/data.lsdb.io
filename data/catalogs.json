@@ -231,6 +231,7 @@
   {
     "label": "Roman",
     "catalogs": [
+      "Commissioning prompt catalogs, Galactic bulge fields (PID 1054)",
       "Commissioning prompt catalogs, Kepler field (PID 1087)",
       "Commissioning prompt catalogs, LMC field (PID 1006)"
     ]
