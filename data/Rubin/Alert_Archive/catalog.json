@@ -4,9 +4,8 @@
   "name": "Alert Archive",
   "description": "Archive of Rubin Observatory alert packets, converted to HATS from the Rubin alert archive. Each row corresponds to an alert triggered by a Difference Image Analysis (DIA) source detection and contains the triggering DIA source, the associated DIA object, and nested previous DIA sources and forced sources. Image cutouts are not included.",
   "urls": {
-    "catalog": "https://data.lsdb.io/hats/rubin_alert_archive",
-    "point_density_map": "data/Rubin/Alert_Archive/point_density.webp",
-    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/rubin_alert_archive"
+    "catalog": "http://slac.data.lsdb.io:10942/lsdb/rubin_alert_archive",
+    "point_density_map": "data/Rubin/Alert_Archive/point_density.webp"
   },
   "other_urls": [
     {
@@ -30,10 +29,6 @@
     {
       "title": "Public data",
       "content": "These are public data. No Rubin data rights are needed to access or use them."
-    },
-    {
-      "title": "What is available",
-      "content": "The Rubin Alert Archive in HATS is currently served from two locations, <code>slac.data.lsdb.io</code> and <code>data.lsdb.io</code>. The catalog hosted from SLAC is updated nightly with the latest alerts issued by Rubin's alert production. The catalog hosted from <code>data.lsdb.io</code> contains the alerts until July 14, 2026, and is currently frozen in time."
     }
   ]
 }
