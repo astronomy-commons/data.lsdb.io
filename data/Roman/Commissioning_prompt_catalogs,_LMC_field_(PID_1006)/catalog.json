@@ -5,7 +5,8 @@
   "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1006 (a Large Magellanic Cloud field in 8 WFI filters), one row per detection per visit and skycell, as held in MAST on 2026-12-08.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01006",
-    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_LMC_field_(PID_1006)/point_density.webp"
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_LMC_field_(PID_1006)/point_density.webp",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01006"
   },
   "other_urls": [
     {
