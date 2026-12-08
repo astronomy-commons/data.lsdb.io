@@ -42,6 +42,7 @@ GROUP_CATALOG_ORDER = {
     "Gaia/Gaia DR4/Variability": [
         "Vari summary",
         "Vari classifier result",
+        "Vari rrlyrae",
     ],
 }
 
