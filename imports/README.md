@@ -4,7 +4,6 @@ Add row AT THE TOP when you import something.
 
 | Catalog Name                                      | Date imported |
 | ------------------------------------------------- | ------------- |
-| [Roman commissioning prompt catalogs, PID 1087](./roman_commissioning_prompt_r01087.ipynb) · [config](./roman_commissioning_prompt_r01087.catalog.toml) · [prep](./roman_commissioning_prompt_r01087.prep_visits.py) | 2026-12-08    |
 | [Legacy Survey DR11.0 North & South](./legacysurvey_dr11.ipynb) | 2026-10-23    |
 | [eRASS3 Main (re-import)](./reimport.erass3.ipynb) · [config](./reimport.erass3.catalog.toml) | 2026-10-26    |
 | [MACHO](./macho.import.ipynb)                     | 2026-11-01    |
