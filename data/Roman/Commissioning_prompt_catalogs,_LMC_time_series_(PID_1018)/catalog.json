@@ -1,0 +1,56 @@
+{
+  "id": "roman_commissioning_prompt_r01018",
+  "label": "Roman/Commissioning prompt catalogs, LMC time series (PID 1018)",
+  "name": "Roman commissioning prompt catalogs: LMC crowded field time series, F146 (PID 1018)",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1018 (crowded field time series of a Large Magellanic Cloud field in F146), one row per detection per visit and skycell, as held in MAST on 2026-12-08.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01018",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01018",
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_LMC_time_series_(PID_1018)/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "content": "STScI recommends commissioning data for becoming familiar with Roman data products and for testing workflows; source detection parameters were tuned on pre-launch simulations. See the commissioning data considerations at roman-docs.stsci.edu.",
+      "type": "warning"
+    },
+    {
+      "title": "Snapshot of 2026-12-08",
+      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds the files as downloaded on 2026-12-08; the column cal_version gives the romancal version of each row. Six columns exist only in the romancal 1.2.0 files and are null elsewhere.",
+      "type": "info"
+    },
+    {
+      "title": "One row per detection",
+      "content": "Visit, skycell, filter and observation time (MJD) are added from the file metadata. There is no global source id: (visit, skycell, label) identifies a row. Sources in overlapping skycells or in several visits appear more than once.",
+      "type": "info"
+    },
+    {
+      "title": "Dense field, 1 arcsec margin",
+      "content": "The catalog has about 1.1 billion rows on 0.4 square degrees (566 visits of one field). The margin cache is 1 arcsec instead of the usual 10 arcsec, so crossmatch radii up to 1 arcsec are supported.",
+      "type": "info"
+    },
+    {
+      "title": "Lookup by visit",
+      "content": "The collection has an index table on visit. For example: catalog.id_search(values={\"visit\": \"v01003001001001\"}) reads only the partitions that hold that visit (one visit covers most of this field).",
+      "type": "info"
+    }
+  ],
+  "metadata": {
+    "numRows": 1104299266,
+    "numColumns": 90,
+    "numPartitions": 1175,
+    "sizeOnDisk": "197.0 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": []
+}
