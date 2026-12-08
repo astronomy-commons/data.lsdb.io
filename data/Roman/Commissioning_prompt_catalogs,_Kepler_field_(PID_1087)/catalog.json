@@ -1,0 +1,46 @@
+{
+  "id": "roman_commissioning_prompt_r01087",
+  "label": "Roman/Commissioning prompt catalogs, Kepler field (PID 1087)",
+  "name": "Roman commissioning prompt catalogs: Kepler field (PID 1087)",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1087 (Kepler field tiling snapshots, F146), one row per detection per visit and skycell, as held in MAST on 2026-12-08.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01087",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01087",
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_Kepler_field_(PID_1087)/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "content": "STScI recommends commissioning data for becoming familiar with Roman data products and for testing workflows; source detection parameters were tuned on pre-launch simulations. See the commissioning data considerations at roman-docs.stsci.edu.",
+      "type": "warning"
+    },
+    {
+      "title": "Snapshot of 2026-12-08",
+      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds the files as downloaded on 2026-12-08: romancal 1.0.2 and 1.0.3 for most visits, 1.2.0 for 1,136 files (column cal_version). Six columns exist only in the 1.2.0 files and are null elsewhere.",
+      "type": "info"
+    },
+    {
+      "title": "One row per detection",
+      "content": "Visit, skycell, filter and observation time (MJD) are added from the file metadata. There is no global source id: (visit, skycell, label) identifies a row. Sources in overlapping skycells or in several visits appear more than once.",
+      "type": "info"
+    }
+  ],
+  "metadata": {
+    "numRows": 69349407,
+    "numColumns": 90,
+    "numPartitions": 66,
+    "sizeOnDisk": "13.1 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": []
+}
