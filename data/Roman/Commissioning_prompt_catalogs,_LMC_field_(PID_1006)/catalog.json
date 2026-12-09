@@ -5,7 +5,8 @@
   "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1006 (a Large Magellanic Cloud field in 8 WFI filters), one row per detection per visit and skycell, as held in MAST on 2026-12-08.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01006",
-    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_LMC_field_(PID_1006)/point_density.webp"
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_LMC_field_(PID_1006)/point_density.webp",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01006"
   },
   "other_urls": [
     {
@@ -25,7 +26,7 @@
     },
     {
       "title": "Snapshot of 2026-12-08",
-      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds the files as downloaded on 2026-12-08; the column cal_version gives the romancal version of each row.",
+      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds the files as downloaded on 2026-12-08; the column cal_version gives the romancal version of each row. Six columns exist only in the romancal 1.2.0 files and are null elsewhere.",
       "type": "info"
     },
     {
@@ -45,10 +46,10 @@
     }
   ],
   "metadata": {
-    "numRows": 1095385434,
-    "numColumns": 84,
+    "numRows": 1095563108,
+    "numColumns": 90,
     "numPartitions": 796,
-    "sizeOnDisk": "178.5 GiB",
+    "sizeOnDisk": "178.6 GiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
   },
   "badges": []
