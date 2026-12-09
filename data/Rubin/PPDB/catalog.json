@@ -30,12 +30,5 @@
       "title": "Requires lsdb 0.12 or newer",
       "content": "Use the newest version of lsdb to work with these data: <code>lsdb</code> 0.12.0 or newer is required (<code>pip install --upgrade lsdb</code>)."
     }
-  ],
-  "metadata": {
-    "numRows": 5548667,
-    "numColumns": 96,
-    "numPartitions": 38,
-    "sizeOnDisk": "3.6 GiB",
-    "hatsBuilder": "hats-import v0.11.1.dev10+g2f02920a2, hats v0.11.1.dev20+geec0d2d1b"
-  }
+  ]
 }
