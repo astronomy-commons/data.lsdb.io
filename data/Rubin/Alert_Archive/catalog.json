@@ -29,6 +29,10 @@
     {
       "title": "Public data",
       "content": "These are public data. No Rubin data rights are needed to access or use them."
+    },
+    {
+      "title": "Requires lsdb 0.12 or newer",
+      "content": "Use the newest version of lsdb to work with these data: <code>lsdb</code> 0.12.0 or newer is required (<code>pip install --upgrade lsdb</code>)."
     }
   ]
 }
