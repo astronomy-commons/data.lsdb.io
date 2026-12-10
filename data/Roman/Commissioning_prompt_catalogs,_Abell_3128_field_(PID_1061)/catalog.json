@@ -1,0 +1,41 @@
+{
+  "id": "roman_commissioning_prompt_r01061",
+  "label": "Roman/Commissioning prompt catalogs, Abell 3128 field (PID 1061)",
+  "name": "Roman commissioning prompt catalogs: Abell 3128 field in 5 filters (PID 1061)",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1061 (a first-look field around the galaxy cluster Abell 3128 in 5 WFI filters), one row per detection per visit and skycell, romancal 1.2.0 reprocessing as held in MAST on 2026-12-10.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01061",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01061",
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_Abell_3128_field_(PID_1061)/point_density.webp"
+  },
+  "metadata": {
+    "numRows": 2227414,
+    "numColumns": 90,
+    "numPartitions": 1,
+    "sizeOnDisk": "513.5 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "badges": [],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "content": "STScI recommends commissioning data for becoming familiar with Roman data products and for testing workflows; source detection parameters were tuned on pre-launch simulations. See the commissioning data considerations at roman-docs.stsci.edu.",
+      "type": "warning"
+    },
+    {
+      "title": "Snapshot of 2026-12-10, romancal 1.2.0",
+      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds all visits of the program as reprocessed with romancal 1.2.0 (files in MAST on 2026-12-10; column cal_version).",
+      "type": "info"
+    }
+  ]
+}
