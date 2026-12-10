@@ -18,16 +18,9 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_classifier_result.html"
     }
   ],
-  "notes": [
-    {
-      "title": "Work in progress",
-      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
-      "type": "warning"
-    }
-  ],
   "metadata": {
     "numRows": 315099329,
-    "numColumns": 56,
+    "numColumns": 57,
     "numPartitions": 195,
     "sizeOnDisk": "33.8 GiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"

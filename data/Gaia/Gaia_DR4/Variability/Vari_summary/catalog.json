@@ -18,16 +18,9 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_summary.html"
     }
   ],
-  "notes": [
-    {
-      "title": "Work in progress",
-      "content": "This HATS version of Gaia DR4 was imported two days after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
-      "type": "warning"
-    }
-  ],
   "metadata": {
     "numRows": 403061676,
-    "numColumns": 134,
+    "numColumns": 135,
     "numPartitions": 627,
     "sizeOnDisk": "121.4 GiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"

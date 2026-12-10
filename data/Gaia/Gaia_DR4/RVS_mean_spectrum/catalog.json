@@ -18,16 +18,9 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_mean_spectrum.html"
     }
   ],
-  "notes": [
-    {
-      "title": "Work in progress",
-      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
-      "type": "warning"
-    }
-  ],
   "metadata": {
     "numRows": 250022127,
-    "numColumns": 16,
+    "numColumns": 17,
     "numPartitions": 6996,
     "sizeOnDisk": "1.4 TiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
