@@ -22,13 +22,6 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_masses_supp.html"
     }
   ],
-  "notes": [
-    {
-      "title": "Work in progress",
-      "type": "warning",
-      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
-    }
-  ],
   "metadata": {
     "numRows": 4357662,
     "numColumns": 20,

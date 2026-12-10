@@ -20,11 +20,6 @@
   ],
   "notes": [
     {
-      "title": "Work in progress",
-      "type": "warning",
-      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
-    },
-    {
       "title": "Known issue (ESA)",
       "type": "info",
       "content": "ESA reports that fewer than 20 sources whose large proper motion is missing in DR4 have no match in this table, because their DR4 position could not be propagated to the E/DR3 epoch; among them is omicron2 Eridani B (DR4 source_id 3195919254111315712). See https://www.cosmos.esa.int/web/gaia/dr4-known-issues#MissingPMParallax."

@@ -2,7 +2,7 @@
   "id": "gaia_dr4_all_source_rvs",
   "label": "Gaia/Gaia DR4/All-source RVS",
   "name": "Gaia DR4 All-source RVS",
-  "description": "Gaia Data Release 4 (ALL_SOURCE_RVS table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 312,247,580 sources processed by the Radial Velocity Spectrometer (RVS) pipeline, with radial velocities, line broadening (vbroad), GRVS magnitudes and radial-velocity statistics: all 101 columns of the ESA table. As in the ESA release, the table keeps every value the pipeline produced, including values that failed ESA's validation (for example faint stars, likely outliers and hot stars). The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "description": "Gaia Data Release 4 (ALL_SOURCE_RVS table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 312,247,580 sources processed by the Radial Velocity Spectrometer (RVS) pipeline, with radial velocities, line broadening (vbroad), GRVS magnitudes and radial-velocity statistics: all 101 columns of the ESA table. As in the ESA release, the table keeps every value the pipeline produced, including values that failed ESA's validation (for example faint stars, likely outliers and hot stars). The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. The positions are at the reference epoch of each source, given in the added column ref_epoch: J2017.5, except for 37 rows. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/gaia_dr4_all_source_rvs",
     "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_all_source_rvs",
@@ -18,16 +18,9 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_all--source_catalogues/ssec_dm_all_source_rvs.html"
     }
   ],
-  "notes": [
-    {
-      "title": "Work in progress",
-      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
-      "type": "warning"
-    }
-  ],
   "metadata": {
     "numRows": 312247580,
-    "numColumns": 103,
+    "numColumns": 104,
     "numPartitions": 177,
     "sizeOnDisk": "27.8 GiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"

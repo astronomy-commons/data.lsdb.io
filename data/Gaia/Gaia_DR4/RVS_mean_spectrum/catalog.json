@@ -2,7 +2,7 @@
   "id": "gaia_dr4_rvs_mean_spectrum",
   "label": "Gaia/Gaia DR4/RVS mean spectrum",
   "name": "Gaia DR4 RVS mean spectrum",
-  "description": "Gaia Data Release 4 RVS mean spectra (RVS_MEAN_SPECTRUM table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 250,022,127 sources, one row per source. The arrays flux and flux_error hold the normalized mean spectrum of the Radial Velocity Spectrometer (RVS) on a wavelength grid from 846 to 870 nm in 0.025 nm steps (961 elements); the other columns describe how the spectrum was combined. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. The table covers the all-source list, so some of its sources are not in gaia_source. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "description": "Gaia Data Release 4 RVS mean spectra (RVS_MEAN_SPECTRUM table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 250,022,127 sources, one row per source. The arrays flux and flux_error hold the normalized mean spectrum of the Radial Velocity Spectrometer (RVS) on a wavelength grid from 846 to 870 nm in 0.025 nm steps (961 elements); the other columns describe how the spectrum was combined. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. The positions are at the reference epoch of each source, given in the added column ref_epoch: J2017.5, except for 9 rows. The table covers the all-source list, so some of its sources are not in gaia_source. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/gaia_dr4_rvs_mean_spectrum",
     "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_rvs_mean_spectrum",
@@ -18,16 +18,9 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_mean_spectrum.html"
     }
   ],
-  "notes": [
-    {
-      "title": "Work in progress",
-      "content": "This HATS version of Gaia DR4 was imported on the day of the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
-      "type": "warning"
-    }
-  ],
   "metadata": {
     "numRows": 250022127,
-    "numColumns": 16,
+    "numColumns": 17,
     "numPartitions": 6996,
     "sizeOnDisk": "1.4 TiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
