@@ -18,13 +18,6 @@
       "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_vim_fl.html"
     }
   ],
-  "notes": [
-    {
-      "title": "Work in progress",
-      "type": "warning",
-      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata."
-    }
-  ],
   "metadata": {
     "numRows": 3775,
     "numColumns": 34,

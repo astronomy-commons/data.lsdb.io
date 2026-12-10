@@ -24,11 +24,6 @@
   ],
   "notes": [
     {
-      "title": "Work in progress",
-      "content": "This HATS version of Gaia DR4 was imported on the day after the release and is still being checked. Mistakes are possible. We may re-import the catalog or change its metadata.",
-      "type": "warning"
-    },
-    {
       "title": "Solar system tables without a sky position",
       "content": "sso_source and sso_reflectance_spectrum (436,551 rows each, one per object) and the 761,349 XP epoch spectra whose transit is not in sso_observation have no fixed sky position, so they are not HATS catalogs. They are served as plain Parquet files in https://data.lsdb.io/hats/gaia_dr4_sso_tables/ (see its README). Join them to this catalog on source_id.",
       "type": "info"
