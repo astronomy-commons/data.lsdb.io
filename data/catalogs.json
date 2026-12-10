@@ -207,11 +207,16 @@
   {
     "label": "HSC (Subaru)",
     "catalogs": [
-      "HSC (Subaru) PDR3 g",
-      "HSC (Subaru) PDR3 i",
-      "HSC (Subaru) PDR3 r",
-      "HSC (Subaru) PDR3 y",
-      "HSC (Subaru) PDR3 z"
+      "HSC (Subaru) PDR3 g (US-East, S3)",
+      "HSC (Subaru) PDR3 g (US-West, HTTP)",
+      "HSC (Subaru) PDR3 i (US-East, S3)",
+      "HSC (Subaru) PDR3 i (US-West, HTTP)",
+      "HSC (Subaru) PDR3 r (US-East, S3)",
+      "HSC (Subaru) PDR3 r (US-West, HTTP)",
+      "HSC (Subaru) PDR3 y (US-East, S3)",
+      "HSC (Subaru) PDR3 y (US-West, HTTP)",
+      "HSC (Subaru) PDR3 z (US-East, S3)",
+      "HSC (Subaru) PDR3 z (US-West, HTTP)"
     ]
   },
   {
