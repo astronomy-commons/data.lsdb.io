@@ -1,6 +1,6 @@
 {
   "id": "hsc_subaru_pdr3_z",
-  "label": "HSC (Subaru)/HSC (Subaru) PDR3 z",
+  "label": "HSC (Subaru)/HSC (Subaru) PDR3 z (US-West, HTTP)",
   "name": "Subaru Hyper Suprime Camera Public Data Release 3 z-band",
   "description": "Hyper Suprime-Cam is a wide-field imaging camera mounted on the 8.2-meter Subaru Telescope. This catalog represents Public Data Release 3 forced photometry table for Wide survey fields in z passband. It covers ~670 square degrees with the depth of ~26 mag.",
   "urls": {
