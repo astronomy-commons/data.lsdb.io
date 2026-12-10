@@ -1,0 +1,41 @@
+{
+  "id": "roman_commissioning_prompt_r01055",
+  "label": "Roman/Commissioning prompt catalogs, M13 time series (PID 1055)",
+  "name": "Roman commissioning prompt catalogs: M13 time series (PID 1055)",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1055 (time series of the globular cluster M13, mainly in F146), one row per detection per visit and skycell, romancal 1.2.0 reprocessing as held in MAST on 2026-12-10.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01055",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01055",
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_M13_time_series_(PID_1055)/point_density.webp"
+  },
+  "metadata": {
+    "numRows": 56823276,
+    "numColumns": 90,
+    "numPartitions": 62,
+    "sizeOnDisk": "11.3 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "badges": [],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "content": "STScI recommends commissioning data for becoming familiar with Roman data products and for testing workflows; source detection parameters were tuned on pre-launch simulations. See the commissioning data considerations at roman-docs.stsci.edu.",
+      "type": "warning"
+    },
+    {
+      "title": "Snapshot of 2026-12-10, romancal 1.2.0",
+      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds all visits of the program as reprocessed with romancal 1.2.0 (files in MAST on 2026-12-10; column cal_version).",
+      "type": "info"
+    }
+  ]
+}

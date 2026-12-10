@@ -1,0 +1,41 @@
+{
+  "id": "roman_commissioning_prompt_r01043",
+  "label": "Roman/Commissioning prompt catalogs, NGC 6811 field (PID 1043)",
+  "name": "Roman commissioning prompt catalogs: NGC 6811 field in 8 filters (PID 1043)",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1043 (repeated visits of the NGC 6811 field in the Kepler field in 8 WFI filters), one row per detection per visit and skycell, romancal 1.2.0 reprocessing as held in MAST on 2026-12-10.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01043",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01043",
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_NGC_6811_field_(PID_1043)/point_density.webp"
+  },
+  "metadata": {
+    "numRows": 34960715,
+    "numColumns": 90,
+    "numPartitions": 37,
+    "sizeOnDisk": "7.5 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "badges": [],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "content": "STScI recommends commissioning data for becoming familiar with Roman data products and for testing workflows; source detection parameters were tuned on pre-launch simulations. See the commissioning data considerations at roman-docs.stsci.edu.",
+      "type": "warning"
+    },
+    {
+      "title": "Snapshot of 2026-12-10, romancal 1.2.0",
+      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds all visits of the program as reprocessed with romancal 1.2.0 (files in MAST on 2026-12-10; column cal_version).",
+      "type": "info"
+    }
+  ]
+}
