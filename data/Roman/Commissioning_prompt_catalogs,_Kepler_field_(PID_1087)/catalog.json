@@ -2,7 +2,7 @@
   "id": "roman_commissioning_prompt_r01087",
   "label": "Roman/Commissioning prompt catalogs, Kepler field (PID 1087)",
   "name": "Roman commissioning prompt catalogs: Kepler field (PID 1087)",
-  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1087 (Kepler field tiling snapshots, F146), one row per detection per visit and skycell, as held in MAST on 2026-12-08.",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1087 (Kepler field tiling snapshots, F146), one row per detection per visit and skycell, romancal 1.2.0 reprocessing as held in MAST on 2026-12-10.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01087",
     "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01087",
@@ -25,26 +25,16 @@
       "type": "warning"
     },
     {
-      "title": "Snapshot of 2026-12-08",
-      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds the files as downloaded on 2026-12-08: romancal 1.0.2 and 1.0.3 for most visits, 1.2.0 for 1,136 files (column cal_version). Six columns exist only in the 1.2.0 files and are null elsewhere.",
-      "type": "info"
-    },
-    {
-      "title": "One row per detection",
-      "content": "Visit, skycell, filter and observation time (MJD) are added from the file metadata. There is no global source id: (visit, skycell, label) identifies a row. Sources in overlapping skycells or in several visits appear more than once.",
-      "type": "info"
-    },
-    {
-      "title": "Lookup by visit",
-      "content": "The collection has an index table on visit. For exapmle: catalog.id_search(values={\"visit\": \"v02025001001024\"}) reads only the partitions that hold that visit.",
+      "title": "Updated 2026-12-10",
+      "content": "Rebuilt on 2026-12-10 from the romancal 1.2.0 reprocessing in MAST: 83,433,549 rows from 489 visits (before: 69,349,407 rows, mixed romancal versions). Skycell names changed with the reprocessing, so (visit, skycell, label) values from the earlier copy do not apply.",
       "type": "info"
     }
   ],
   "metadata": {
-    "numRows": 69349407,
+    "numRows": 83433549,
     "numColumns": 90,
-    "numPartitions": 66,
-    "sizeOnDisk": "13.1 GiB",
+    "numPartitions": 79,
+    "sizeOnDisk": "19.3 GiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
   },
   "badges": []

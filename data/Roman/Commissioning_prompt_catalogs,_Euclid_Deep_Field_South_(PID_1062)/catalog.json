@@ -1,0 +1,41 @@
+{
+  "id": "roman_commissioning_prompt_r01062",
+  "label": "Roman/Commissioning prompt catalogs, Euclid Deep Field South (PID 1062)",
+  "name": "Roman commissioning prompt catalogs: Euclid Deep Field South in 6 filters (PID 1062)",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1062 (a test field of the High Latitude Time Domain Survey in the Euclid Deep Field South in 6 WFI filters), one row per detection per visit and skycell, romancal 1.2.0 reprocessing as held in MAST on 2026-12-10.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01062",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01062",
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_Euclid_Deep_Field_South_(PID_1062)/point_density.webp"
+  },
+  "metadata": {
+    "numRows": 9461137,
+    "numColumns": 90,
+    "numPartitions": 11,
+    "sizeOnDisk": "2.1 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "badges": [],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "content": "STScI recommends commissioning data for becoming familiar with Roman data products and for testing workflows; source detection parameters were tuned on pre-launch simulations. See the commissioning data considerations at roman-docs.stsci.edu.",
+      "type": "warning"
+    },
+    {
+      "title": "Snapshot of 2026-12-10, romancal 1.2.0",
+      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds all visits of the program as reprocessed with romancal 1.2.0 (files in MAST on 2026-12-10; column cal_version).",
+      "type": "info"
+    }
+  ]
+}

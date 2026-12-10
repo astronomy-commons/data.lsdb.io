@@ -2,7 +2,7 @@
   "id": "roman_commissioning_prompt_r01006",
   "label": "Roman/Commissioning prompt catalogs, LMC field (PID 1006)",
   "name": "Roman commissioning prompt catalogs: LMC field, 8 filters (PID 1006)",
-  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1006 (a Large Magellanic Cloud field in 8 WFI filters), one row per detection per visit and skycell, as held in MAST on 2026-12-08.",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1006 (a Large Magellanic Cloud field in 8 WFI filters), one row per detection per visit and skycell, romancal 1.2.0 reprocessing as held in MAST on 2026-12-10.",
   "urls": {
     "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01006",
     "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_LMC_field_(PID_1006)/point_density.webp",
@@ -25,31 +25,16 @@
       "type": "warning"
     },
     {
-      "title": "Snapshot of 2026-12-08",
-      "content": "Prompt catalogs in MAST are not versioned and are overwritten on reprocessing. This copy holds the files as downloaded on 2026-12-08; the column cal_version gives the romancal version of each row. Six columns exist only in the romancal 1.2.0 files and are null elsewhere.",
-      "type": "info"
-    },
-    {
-      "title": "One row per detection",
-      "content": "Visit, skycell, filter and observation time (MJD) are added from the file metadata. There is no global source id: (visit, skycell, label) identifies a row. Sources in overlapping skycells or in several visits appear more than once.",
-      "type": "info"
-    },
-    {
-      "title": "Dense field, 1 arcsec margin",
-      "content": "The catalog has about 1.1 billion rows on 1.3 square degrees. The margin cache is 1 arcsec instead of the usual 10 arcsec, so crossmatch radii up to 1 arcsec are supported.",
-      "type": "info"
-    },
-    {
-      "title": "Lookup by visit",
-      "content": "The collection has an index table on visit. For example: catalog.id_search(values={\"visit\": \"v01001001001019\"}) reads only the partitions that hold that visit (one visit covers most of this field).",
+      "title": "Updated 2026-12-10",
+      "content": "Rebuilt on 2026-12-10 from the romancal 1.2.0 reprocessing in MAST: 1,856,104,847 rows from 744 visits (before: 1,095,563,108 rows, mixed romancal versions). Skycell names changed with the reprocessing, so (visit, skycell, label) values from the earlier copy do not apply.",
       "type": "info"
     }
   ],
   "metadata": {
-    "numRows": 1095563108,
+    "numRows": 1856104847,
     "numColumns": 90,
-    "numPartitions": 796,
-    "sizeOnDisk": "178.6 GiB",
+    "numPartitions": 1908,
+    "sizeOnDisk": "400.6 GiB",
     "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
   },
   "badges": []
