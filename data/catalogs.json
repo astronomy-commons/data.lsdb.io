@@ -244,6 +244,7 @@
     "label": "Roman",
     "catalogs": [
       "Commissioning prompt catalogs, Abell 3128 field (PID 1061)",
+      "Commissioning prompt catalogs, bandpass uniformity in the NGC 6811 field (PID 1007)",
       "Commissioning prompt catalogs, COSMOS field (PID 1049)",
       "Commissioning prompt catalogs, Euclid Deep Field South (PID 1062)",
       "Commissioning prompt catalogs, Galactic bulge fields (PID 1054)",
@@ -253,7 +254,16 @@
       "Commissioning prompt catalogs, M13 time series (PID 1055)",
       "Commissioning prompt catalogs, NGC 1316 field (PID 1060)",
       "Commissioning prompt catalogs, NGC 1433 and NGC 300 (PID 1089)",
-      "Commissioning prompt catalogs, NGC 6811 field (PID 1043)"
+      "Commissioning prompt catalogs, NGC 6811 field (PID 1043)",
+      {
+        "label": "Rapid",
+        "catalogs": [
+          "Rally alerts, diaObject with light curves",
+          "Rally alerts, diaObject with light curves (injected test set)",
+          "Rally alerts, diaSource",
+          "Rally alerts, diaSource (injected test set)"
+        ]
+      }
     ]
   },
   {

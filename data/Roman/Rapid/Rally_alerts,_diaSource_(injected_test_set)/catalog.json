@@ -1,0 +1,32 @@
+{
+  "id": "roman_rapid_rally_injected_dia_source",
+  "label": "Roman/Rapid/Rally alerts, diaSource (injected test set)",
+  "name": "Roman RAPID Rally alerts: diaSource (injected test set)",
+  "description": "RAPID difference-imaging alerts for the injected test set of program 1062, one row per difference-image detection; preliminary, unvetted output of 2026-12-10.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_rapid_rally_injected_dia_source",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_rapid_rally_injected_dia_source",
+    "point_density_map": "data/Roman/Rapid/Rally_alerts,_diaSource_(injected_test_set)/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-rapid-rally.s3.us-east-1.amazonaws.com/README.md"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Preliminary, unvetted alerts",
+      "content": "Test output of the RAPID pipeline made on 2026-12-10 for the Roman Rally. No quality cut was applied to the difference images or the alerts, and most alerts in crowded fields are not astrophysical transients (column reliability, threshold 0.5134). The provider states that nothing here is a release.",
+      "type": "warning"
+    }
+  ],
+  "metadata": {
+    "numRows": 539236,
+    "numColumns": 78,
+    "numPartitions": 1,
+    "sizeOnDisk": "88.0 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": []
+}
