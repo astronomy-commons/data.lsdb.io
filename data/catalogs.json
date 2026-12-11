@@ -160,6 +160,12 @@
           "All-source",
           "DR3 neighbourhood",
           {
+            "label": "Extra-galactic",
+            "catalogs": [
+              "QSO candidates"
+            ]
+          },
+          {
             "label": "Non-single stars",
             "catalogs": [
               "Acceleration astro",
