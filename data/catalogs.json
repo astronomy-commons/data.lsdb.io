@@ -50,6 +50,7 @@
           {
             "label": "MER",
             "catalogs": [
+              "Catalogue (Deep Mode)",
               "Catalogue (Deep Survey)",
               "Catalogue (Wide Survey)",
               "Cutouts (Deep Survey)",
