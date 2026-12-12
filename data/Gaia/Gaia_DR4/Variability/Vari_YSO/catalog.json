@@ -1,0 +1,36 @@
+{
+  "id": "gaia_dr4_vari_yso",
+  "label": "Gaia/Gaia DR4/Variability/Vari YSO",
+  "name": "Gaia DR4 Vari YSO",
+  "description": "Gaia Data Release 4 young stellar objects (VARI_YSO table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 218,341 rows, one per source: periodicity and asymmetry indices and the resulting variability class, the variability timescale and amplitude in the G band, and G versus G-RP colour-magnitude correlation, slope and label: all 12 columns of the ESA table. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_vari_yso",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_vari_yso",
+    "point_density_map": "data/Gaia/Gaia_DR4/Variability/Vari_YSO/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_yso.html"
+    }
+  ],
+  "metadata": {
+    "numRows": 218341,
+    "numColumns": 14,
+    "numPartitions": 12,
+    "sizeOnDisk": "13.6 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}

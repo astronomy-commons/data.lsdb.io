@@ -1,0 +1,36 @@
+{
+  "id": "gaia_dr4_ap_class",
+  "label": "Gaia/Gaia DR4/Astrophysical parameters/AP class",
+  "name": "Gaia DR4 AP class",
+  "description": "Gaia Data Release 4 source classification from the Apsis modules DSC, OA and UCA (AP_CLASS table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 1,791,382,242 rows, one per source: DSC class probabilities (quasar, galaxy, star) from several classifier variants, the joint DSC class label, OA and UCA class labels and neuron information, and processing flags: all 32 columns of the ESA table. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id, and ref_epoch, the reference epoch of that position (J2017.5 for all but 32,912 rows). Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_ap_class",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_ap_class",
+    "point_density_map": "data/Gaia/Gaia_DR4/Astrophysical_parameters/AP_class/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_astrophysical_parameters/ssec_dm_ap_class.html"
+    }
+  ],
+  "metadata": {
+    "numRows": 1791382242,
+    "numColumns": 35,
+    "numPartitions": 567,
+    "sizeOnDisk": "117.9 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}

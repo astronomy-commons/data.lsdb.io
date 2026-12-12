@@ -1,0 +1,40 @@
+{
+  "id": "gaia_dr4_vari_long_period_variable",
+  "label": "Gaia/Gaia DR4/Variability/Vari long period variable",
+  "name": "Gaia DR4 Vari long period variable",
+  "description": "Gaia Data Release 4 long-period variables (VARI_LONG_PERIOD_VARIABLE table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 4,437,454 rows, one per source: a periodicity-consistency score, RP-spectrum statistics, the chemical type (O-rich or C-rich), and Fourier-series models of the G, BP, RP and radial-velocity time series (frequencies, mean values, amplitudes, phases, residuals): all 47 columns of the ESA table. ESA's documentation lists known issues for this table. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_vari_long_period_variable",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_vari_long_period_variable",
+    "point_density_map": "data/Gaia/Gaia_DR4/Variability/Vari_long_period_variable/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_long_period_variable.html"
+    },
+    {
+      "label": "Known issues",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4-known-issues"
+    }
+  ],
+  "metadata": {
+    "numRows": 4437454,
+    "numColumns": 49,
+    "numPartitions": 12,
+    "sizeOnDisk": "400.9 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}

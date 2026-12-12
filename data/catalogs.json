@@ -158,13 +158,23 @@
           "XP continuous mean spectrum",
           "XP continuous mean spectrum correlations",
           "All-source",
+          {
+            "label": "Astrophysical parameters",
+            "catalogs": [
+              "AP class",
+              "AP RVS",
+              "AP XP"
+            ]
+          },
           "DR3 neighbourhood",
           {
             "label": "Extra-galactic",
             "catalogs": [
+              "Galaxy candidates",
               "QSO candidates"
             ]
           },
+          "Gaia CRF4",
           {
             "label": "Non-single stars",
             "catalogs": [
@@ -186,12 +196,24 @@
               "SSO XP epoch spectrum"
             ]
           },
+          "Synthetic photometry GSPC",
           {
             "label": "Variability",
             "catalogs": [
               "Vari summary",
               "Vari classifier result",
-              "Vari rrlyrae"
+              "Vari rrlyrae",
+              "Vari AGN",
+              "Vari cepheid",
+              "Vari compact companion",
+              "Vari eclipsing binary",
+              "Vari flaring star",
+              "Vari long period variable",
+              "Vari microlensing",
+              "Vari planetary transit",
+              "Vari rotation modulation",
+              "Vari short timescale",
+              "Vari YSO"
             ]
           }
         ]

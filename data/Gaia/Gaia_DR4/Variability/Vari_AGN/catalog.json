@@ -1,0 +1,36 @@
+{
+  "id": "gaia_dr4_vari_agn",
+  "label": "Gaia/Gaia DR4/Variability/Vari AGN",
+  "name": "Gaia DR4 Vari AGN",
+  "description": "Gaia Data Release 4 AGN variability parameters (VARI_AGN table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 1,966,371 rows, one per source: variability statistics of the G-band light curve for AGN: fractional variability, structure-function index and its scatter, quasar and non-quasar variability metrics, flux percentile ratios, Stetson indices, slopes, skew and other variability indices: all 27 columns of the ESA table. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_vari_agn",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_vari_agn",
+    "point_density_map": "data/Gaia/Gaia_DR4/Variability/Vari_AGN/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_agn.html"
+    }
+  ],
+  "metadata": {
+    "numRows": 1966371,
+    "numColumns": 29,
+    "numPartitions": 12,
+    "sizeOnDisk": "192.8 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}
