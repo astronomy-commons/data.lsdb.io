@@ -1,0 +1,36 @@
+{
+  "id": "gaia_dr4_vari_short_timescale",
+  "label": "Gaia/Gaia DR4/Variability/Vari short timescale",
+  "name": "Gaia DR4 Vari short timescale",
+  "description": "Gaia Data Release 4 short-timescale variables (VARI_SHORT_TIMESCALE table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 8,386,659 rows, one per source: an amplitude estimate, the number of field-of-view transits, the mean Abbe value, the characteristic timescales and values from the variogram, and a frequency search result: all 9 columns of the ESA table. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id, and ref_epoch, the reference epoch of that position (J2017.5 for all but 34 rows). Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_vari_short_timescale",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_vari_short_timescale",
+    "point_density_map": "data/Gaia/Gaia_DR4/Variability/Vari_short_timescale/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_short_timescale.html"
+    }
+  ],
+  "metadata": {
+    "numRows": 8386659,
+    "numColumns": 12,
+    "numPartitions": 12,
+    "sizeOnDisk": "326.8 MiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}

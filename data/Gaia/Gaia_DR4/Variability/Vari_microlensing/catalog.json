@@ -1,0 +1,40 @@
+{
+  "id": "gaia_dr4_vari_microlensing",
+  "label": "Gaia/Gaia DR4/Variability/Vari microlensing",
+  "name": "Gaia DR4 Vari microlensing",
+  "description": "Gaia Data Release 4 microlensing events (VARI_MICROLENSING table) from the European Space Agency (ESA) Gaia mission, released on 2 December 2026. It has 1,360 rows, one per source: Paczynski microlensing model fits at levels 0 to 3: baseline magnitudes, impact parameter, event timescale, time of maximum, blending fractions, parallax, astrometric source parameters, Einstein radius and chi-square values: all 70 columns of the ESA table. ESA's documentation lists known issues for this table. The input ESA table has no coordinate columns; this HATS catalog adds ra and dec, copied from all_source_astrometry by source_id. Converted to HATS from the ESA bulk Parquet files, with a 10 arcsec margin and an index on source_id.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/gaia_dr4_vari_microlensing",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/gaia_dr4_vari_microlensing",
+    "point_density_map": "data/Gaia/Gaia_DR4/Variability/Vari_microlensing/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_microlensing.html"
+    },
+    {
+      "label": "Known issues",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4-known-issues"
+    }
+  ],
+  "metadata": {
+    "numRows": 1360,
+    "numColumns": 72,
+    "numPartitions": 9,
+    "sizeOnDisk": "941.0 KiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ]
+}
