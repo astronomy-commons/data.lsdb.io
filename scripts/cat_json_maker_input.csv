@@ -1,0 +1,36 @@
+object_name,label,catalog_name,supergroup,group,group_long
+mer_catalogue_deep_visits/,Catalogue (Deep Visits),Deep Visits,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+mer_catalogue_wide_mode/,Catalogue (Wide Mode),Wide Mode,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+mer_cutouts_deep_mode/,Cutouts (Deep Mode),Cutouts - Deep Mode,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+mer_cutouts_deep_visits/,Cutouts (Deep Visits),Cutouts - Deep Visits,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+mer_cutouts_wide_mode/,Cutouts (Wide Mode),Cutouts - Wide Mode,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+mer_morphology_deep_mode/,Morphology (Deep Mode),Morphology - Deep Mode,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+mer_morphology_deep_visits/,Morphology (Deep Visits),Morphology - Deep Visits,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+mer_morphology_wide_mode/,Morphology (Wide Mode),Morphology - Wide Mode,Euclid/Euclid DR1,MER,merged mosaics and object catalogue
+phz_classification_deep_mode/,Classification (Deep Mode),Classification - Deep Mode,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_classification_deep_visits/,Classification (Deep Visits),Classification - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_galaxy_sed_deep_visits/,Galaxy SED (Deep Visits),Galaxy SED - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_nir_physical_parameters_deep_mode/,NIR Physical Parameters (Deep Mode),NIR Physical Parameters - Deep Mode,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_nir_physical_parameters_deep_visits/,NIR Physical Parameters (Deep Visits),NIR Physical Parameters - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_photo_z_deep_mode/,Photo-z (Deep Mode),Photo-z - Deep Mode,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_photo_z_deep_visits/,Photo-z (Deep Visits),Photo-z - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_photo_z_wide/,Photo-z (Wide),Photo-z - Wide,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_physical_parameters_deep_mode/,Physical Parameters (Deep Mode),Physical Parameters - Deep Mode,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_physical_parameters_deep_visits/,Physical Parameters (Deep Visits),Physical Parameters - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_qso_physical_parameters_deep_mode/,QSO Physical Parameters (Deep Mode),QSO Physical Parameters - Deep Mode,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_qso_physical_parameters_deep_visits/,QSO Physical Parameters (Deep Visits),QSO Physical Parameters - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_star_sed_deep_visits/,Star SED (Deep Visits),Star SED - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_star_template_deep_mode/,Star Template (Deep Mode),Star Template - Deep Mode,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+phz_star_template_deep_visits/,Star Template (Deep Visits),Star Template - Deep Visits,Euclid/Euclid DR1,PHZ,photometric redshifts and physical parameters
+spectro_line_features_spe_atomic_indices_deep_visits/,Lines Atomic Indices (Deep Visits),Lines Atomic Indices - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_line_features_spe_continuum_features_deep_visits/,Lines Continuum Features (Deep Visits),Lines Continuum Features - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_line_features_spe_line_features_deep_visits/,Lines (Deep Visits),Lines - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_line_features_spe_molecular_indices_deep_visits/,Lines Molecular Indices (Deep Visits),Lines Molecular Indices - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_model_spe_galaxy_models_deep_visits/,Models Galaxy Candidates (Deep Visits),Models Galaxy Candidates - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_model_spe_qso_models_deep_visits/,Models QSO Candidates (Deep Visits),Models QSO Candidates - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_model_spe_star_models_deep_visits/,Models Star Candidates (Deep Visits),Models Star Candidates - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_z_spe_classification_deep_visits/,Redshift Classification (Deep Visits),Redshift Classification - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_z_spe_galaxy_candidates_deep_visits/,Redshift Galaxy Candidates (Deep Visits),Redshift Galaxy Candidates - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_z_spe_qso_candidates_deep_visits/,Redshift QSO Candidates (Deep Visits),Redshift QSO Candidates - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_z_spe_quality_deep_visits/,Redshift Quality (Deep Visits),Redshift Quality - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
+spectro_z_spe_star_candidates_deep_visits/,Redshift Star Candidates (Deep Visits),Redshift Star Candidates - Deep Visits,Euclid/Euclid DR1,SPE,spectroscopic redshifts and spectral features
