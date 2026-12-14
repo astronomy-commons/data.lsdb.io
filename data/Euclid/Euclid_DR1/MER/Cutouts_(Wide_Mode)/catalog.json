@@ -1,7 +1,7 @@
 {
   "id": "mer_cutouts_wide_mode",
   "label": "Euclid/Euclid DR1/MER/Cutouts (Wide Mode)",
-  "name": "Euclid DR1 MER - 4",
+  "name": "Euclid DR1 MER - Cutouts - Wide Mode",
   "description": "Euclid is a space-based survey observatory launched by the European Space Agency (ESA) in July 2023, which aims to map the large-scale structure of the Universe to better understand dark energy and dark matter. The first stage of Data Release 1 (DR1 Foundation) was released on 12 November 2026. This is the DR1 table mer_cutouts_wide_mode from the MER (merged mosaics and object catalogue) products, converted to HATS by IRSA.",
   "urls": {
     "collection": "s3://nasa-irsa-euclid-dr1/contributed/dr1/hats/reformatted_catalogs/mer_cutouts_wide_mode",
