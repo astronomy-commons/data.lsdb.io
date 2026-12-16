@@ -1,0 +1,36 @@
+{
+  "id": "roman_commissioning_exposure_r01084",
+  "label": "Roman/Commissioning exposure catalogs, PFAC deep field in 5 filters (PID 1084)",
+  "name": "Roman commissioning exposure catalogs: PFAC deep field in 5 filters (PID 1084)",
+  "description": "Single-exposure, single-detector Level 4 source catalogs of Roman commissioning program 1084 (PFAC deep field, F087, F106, F129, F158, F184): 429 exposures, one row per detection per exposure, for light curves at full cadence.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_exposure_r01084",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_exposure_r01084",
+    "point_density_map": "data/Roman/Commissioning_exposure_catalogs,_PFAC_deep_field_in_5_filters_(PID_1084)/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "type": "warning",
+      "content": "STScI recommends these data for learning the data products and testing workflows; source detection was tuned on pre-launch simulations."
+    }
+  ],
+  "metadata": {
+    "numRows": 54859005,
+    "numColumns": 91,
+    "numPartitions": 58,
+    "sizeOnDisk": "12.0 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": []
+}
