@@ -311,6 +311,8 @@
       "Commissioning prompt catalogs, COSMOS field (PID 1049)",
       "Commissioning prompt catalogs, Euclid Deep Field South (PID 1062)",
       "Commissioning prompt catalogs, Galactic bulge fields (PID 1054)",
+      "Commissioning prompt catalogs, Gum 31 field (PID 1059)",
+      "Commissioning prompt catalogs, HLWAS tiling checkout (PID 1086)",
       "Commissioning prompt catalogs, Kepler field (PID 1087)",
       "Commissioning prompt catalogs, LMC field (PID 1006)",
       "Commissioning prompt catalogs, LMC time series (PID 1018)",
@@ -318,6 +320,8 @@
       "Commissioning prompt catalogs, NGC 1316 field (PID 1060)",
       "Commissioning prompt catalogs, NGC 1433 and NGC 300 (PID 1089)",
       "Commissioning prompt catalogs, NGC 6811 field (PID 1043)",
+      "Commissioning prompt catalogs, Orion Nebula and Trapezium Cluster (PID 1083)",
+      "Commissioning prompt catalogs, PFAC deep field (PID 1084)",
       "GBTDS Commissioning Catalog",
       {
         "label": "Rapid",
