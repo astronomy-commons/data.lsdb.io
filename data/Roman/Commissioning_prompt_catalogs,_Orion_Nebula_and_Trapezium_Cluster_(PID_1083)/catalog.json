@@ -1,0 +1,36 @@
+{
+  "id": "roman_commissioning_prompt_r01083",
+  "label": "Roman/Commissioning prompt catalogs, Orion Nebula and Trapezium Cluster (PID 1083)",
+  "name": "Roman commissioning prompt catalogs: Orion Nebula and Trapezium Cluster (PID 1083)",
+  "description": "Per-visit prompt Level 4 source catalogs of Roman commissioning program 1083 (the Orion Nebula and Trapezium Cluster in 5 WFI filters, and an ecliptic field), one row per detection per visit and skycell, romancal 1.2.0 reprocessing as held in MAST on 2026-12-16.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_prompt_r01083",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_prompt_r01083",
+    "point_density_map": "data/Roman/Commissioning_prompt_catalogs,_Orion_Nebula_and_Trapezium_Cluster_(PID_1083)/point_density.webp"
+  },
+  "metadata": {
+    "numRows": 7897408,
+    "numColumns": 90,
+    "numPartitions": 9,
+    "sizeOnDisk": "1.8 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "badges": [],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "content": "STScI recommends commissioning data for becoming familiar with Roman data products and for testing workflows; source detection parameters were tuned on pre-launch simulations. See the commissioning data considerations at roman-docs.stsci.edu.",
+      "type": "warning"
+    }
+  ]
+}
