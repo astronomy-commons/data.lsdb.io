@@ -1,0 +1,36 @@
+{
+  "id": "roman_commissioning_exposure_r01054",
+  "label": "Roman/Commissioning exposure catalogs, Galactic bulge fields in F146 (PID 1054)",
+  "name": "Roman commissioning exposure catalogs: Galactic bulge fields in F146 (PID 1054)",
+  "description": "Single-exposure, single-detector Level 4 source catalogs of Roman commissioning program 1054 (early Galactic Bulge Time Domain Survey observations, F146): 270 exposures, one row per detection per exposure, for light curves at full cadence.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_commissioning_exposure_r01054",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_commissioning_exposure_r01054",
+    "point_density_map": "data/Roman/Commissioning_exposure_catalogs,_Galactic_bulge_fields_in_F146_(PID_1054)/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://roman-pipeline.readthedocs.io/en/stable/roman/source_catalog/main.html"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Commissioning data",
+      "type": "warning",
+      "content": "STScI recommends these data for learning the data products and testing workflows; source detection was tuned on pre-launch simulations."
+    }
+  ],
+  "metadata": {
+    "numRows": 179090043,
+    "numColumns": 91,
+    "numPartitions": 151,
+    "sizeOnDisk": "37.7 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": []
+}

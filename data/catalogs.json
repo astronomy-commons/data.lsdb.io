@@ -302,6 +302,9 @@
   {
     "label": "Roman",
     "catalogs": [
+      "Commissioning exposure catalogs, Galactic bulge fields in F146 (PID 1054)",
+      "Commissioning exposure catalogs, Kepler field in F146 (PID 1087)",
+      "Commissioning exposure catalogs, M13 time series in F146 (PID 1055)",
       "Commissioning prompt catalogs, Abell 3128 field (PID 1061)",
       "Commissioning prompt catalogs, bandpass uniformity in the NGC 6811 field (PID 1007)",
       "Commissioning prompt catalogs, COSMOS field (PID 1049)",
@@ -314,6 +317,7 @@
       "Commissioning prompt catalogs, NGC 1316 field (PID 1060)",
       "Commissioning prompt catalogs, NGC 1433 and NGC 300 (PID 1089)",
       "Commissioning prompt catalogs, NGC 6811 field (PID 1043)",
+      "GBTDS Commissioning Catalog",
       {
         "label": "Rapid",
         "catalogs": [

@@ -1,0 +1,40 @@
+{
+  "id": "roman_gbtds_commissioning",
+  "label": "Roman/GBTDS Commissioning Catalog",
+  "name": "Roman GBTDS Commissioning Catalog",
+  "description": "Point sources in the six Galactic Bulge Time Domain Survey fields from Roman commissioning images: PSF photometry in 8 WFI filters, one row per source (Terry et al. 2026, version 0.1).",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/roman_gbtds_commissioning",
+    "slac_catalog": "http://slac.data.lsdb.io:10942/lsdb/roman/roman_gbtds_commissioning",
+    "point_density_map": "data/Roman/GBTDS_Commissioning_Catalog/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://doi.org/10.5281/zenodo.24993197"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://zenodo.org/records/24993197/files/ReadMe.txt"
+    },
+    {
+      "label": "Research paper",
+      "url": "https://arxiv.org/abs/2612.19240"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Preliminary commissioning data",
+      "type": "warning",
+      "content": "Shared-risk catalog; the authors expect a better one during GBTDS Season 1. Not corrected for completeness; saturated stars (<filter>_sat = 1) are less reliable."
+    }
+  ],
+  "metadata": {
+    "numRows": 57476924,
+    "numColumns": 66,
+    "numPartitions": 38,
+    "sizeOnDisk": "4.1 GiB",
+    "hatsBuilder": "hats-import v0.12.1.dev1+g805cd9cf0, hats v0.12.0"
+  },
+  "badges": []
+}
