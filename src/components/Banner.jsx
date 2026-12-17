@@ -20,3 +20,13 @@ export const WarningBanner = ({ title, children }) => {
     </Alert>
   );
 };
+
+export const LicenseUsageBanner = ({ title, children }) => {
+  const isString = typeof children === 'string';
+  return (
+    <Alert severity='info' color='warning'>
+      {title && <h5>{title}</h5>}
+      {isString ? <div dangerouslySetInnerHTML={{ __html: children }} /> : children}
+    </Alert>
+  );
+};

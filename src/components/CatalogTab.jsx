@@ -6,7 +6,7 @@ import {
   getReadCommand,
   getDownloadCommand,
 } from '../components/LoadDataSection';
-import { InfoBanner, WarningBanner } from './Banner';
+import { InfoBanner, LicenseUsageBanner, WarningBanner } from './Banner';
 import ReferencesSection from '../components/ReferencesSection';
 import Stack from '@mui/material/Stack';
 import { useNavigate } from 'react-router-dom';
@@ -247,7 +247,13 @@ const createNotes = (notes) => {
   return (
     <div className='notes'>
       {notes.map((note, i) => {
-        const Banner = note.type?.toLowerCase() === 'warning' ? WarningBanner : InfoBanner;
+        // const Banner = note.type?.toLowerCase() === 'warning' ? WarningBanner : InfoBanner;
+        const Banner =
+          note.type?.toLowerCase() === 'warning'
+            ? WarningBanner
+            : note.type?.toLowerCase() === 'license-usage'
+              ? LicenseUsageBanner
+              : InfoBanner;
         return (
           <Banner title={note.title} key={`note-${i}`}>
             {note.content}

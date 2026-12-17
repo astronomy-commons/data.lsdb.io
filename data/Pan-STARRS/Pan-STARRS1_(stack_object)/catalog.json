@@ -2,7 +2,7 @@
   "id": "pan_starrs1_stack_object",
   "label": "Pan-STARRS/Pan-STARRS1 (stack object)",
   "name": "Pan-STARRS1 (stack object)",
-  "description": "Catalog of objects detected in stacked (co-added) images from the Pan-STARRS1 survey. Stacking improves detection of faint sources by combining multiple exposures.",
+  "description": "Pan-STARRS is a system for wide-field astronomical imaging developed and operated by the Institute for Astronomy at the University of Hawaii. Pan-STARRS1 (PS1) is the first part of Pan-STARRS to be completed. The survey used a 1.8 meter telescope and its 1.4 Gigapixel camera to image the sky in five broadband filters (g, r, i, z, y). This catalog includes objects detected in stacked (co-added) images from the Pan-STARRS1 survey. Stacking improves detection of faint sources by combining multiple exposures.",
   "urls": {
     "collection": "s3://stpubdata/panstarrs/ps1/public/hats/stack_object",
     "point_density_map": "data/Pan-STARRS/Pan-STARRS1_(stack_object)/point_density.webp"
@@ -21,11 +21,26 @@
     },
     {
       "label": "Column descriptions",
-      "url": "https://outerspace.stsci.edu/spaces/PANSTARRS/pages/298812329/PS1+Stack+objects+and+photometry"
+      "url": "https://mast.stsci.edu/schema_browser/#/ps1_dr2/stack_object"
     },
     {
       "label": "Research paper",
       "url": "https://ui.adsabs.harvard.edu/abs/2016arXiv161205560C/abstract"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Acknowledgements",
+      "content": "<blockquote>The Pan-STARRS1 Surveys (PS1) and the PS1 public science archive have been made possible through contributions by the Institute for Astronomy, the University of Hawaii, the Pan-STARRS Project Office, the Max-Planck Society and its participating institutes, the Max Planck Institute for Astronomy, Heidelberg and the Max Planck Institute for Extraterrestrial Physics, Garching, The Johns Hopkins University, Durham University, the University of Edinburgh, the Queen's University Belfast, the Harvard-Smithsonian Center for Astrophysics, the Las Cumbres Observatory Global Telescope Network Incorporated, the National Central University of Taiwan, the Space Telescope Science Institute, the National Aeronautics and Space Administration under Grant No. NNX08AR22G issued through the Planetary Science Division of the NASA Science Mission Directorate, the National Science Foundation Grant No. AST-1238877, the University of Maryland, Eotvos Lorand University (ELTE), the Los Alamos National Laboratory, and the Gordon and Betty Moore Foundation.</blockquote>In addition, please cite the papers describing the instrument, survey, and data analysis listed in the <a href=\"https://outerspace.stsci.edu/spaces/PANSTARRS/pages/298812201/Pan-STARRS1+data+archive+home+page#PanSTARRS1dataarchivehomepage-acknowledgmentCreditwhereitisdue\">PS1 documentation</a> as appropriate."
+    },
+    {
+      "title": "License & usage restrictions",
+      "type": "License-Usage",
+      "content": "These data are subject to a <a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0 license</a>.  Attribution (acknowledgement & citation) required."
+    },
+    {
+      "title": "Note",
+      "content": "This HATS catalog is equivalent to the legacy MAST TAP service <a href=\"https://outerspace.stsci.edu/spaces/PANSTARRS/pages/298812432/PS1+StackObjectView+table+fields\">StackObjectView</a>. See the <a href=\"https://outerspace.stsci.edu/spaces/PANSTARRS/pages/298812394/PS1+Database+object+and+detection+tables#PS1Databaseobjectanddetectiontables-ViewsinDR1andDR2\">PanSTARRS DR2 documentation</a> for more information."
     }
   ],
   "badges": [
