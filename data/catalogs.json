@@ -6,6 +6,12 @@
     ]
   },
   {
+    "label": "AGN-DB",
+    "catalogs": [
+      "AGN-DB"
+    ]
+  },
+  {
     "label": "DELVE",
     "catalogs": [
       "DELVE DR2 (US-East, S3)",

@@ -1,0 +1,39 @@
+{
+  "id": "agndb",
+  "label": "AGN-DB/AGN-DB",
+  "name": "AGN-DB v1.0.1",
+  "description": "The Active Galactic Nuclei Database (AGN-DB) is a multi-wavelength, all-sky compilation of AGN and AGN candidates from 120 public catalogs and samples, spanning radio to gamma-ray wavelengths and cross-matched with the Bayesian framework LyRA. It contains about 8.1 million unique sources: 7.7 million AGN and AGN candidates, of which 6.7 million are classified as AGN, plus about 340 thousand likely or confirmed stars, marked by star_flag. Each source has merged coordinates and, where available, redshift, photometry and classifications, along with the individual values from every contributing catalog. The close_intra_dup_partner column is excluded.",
+  "urls": {
+    "collection": "https://data.lsdb.io/hats/agndb",
+    "point_density_map": "data/AGN-DB/AGN-DB/point_density.webp"
+  },
+  "other_urls": [
+    {
+      "label": "Official release",
+      "url": "https://alessandropeca.com/agndb.html"
+    },
+    {
+      "label": "Column descriptions",
+      "url": "https://alessandropeca.com/agndb.html#col-description"
+    },
+    {
+      "label": "Research paper",
+      "url": "https://arxiv.org/abs/2609.04322"
+    }
+  ],
+  "badges": [
+    {
+      "title": "US-West"
+    },
+    {
+      "title": "HTTP"
+    }
+  ],
+  "metadata": {
+    "numRows": 8062522,
+    "numColumns": 636,
+    "numPartitions": 18,
+    "sizeOnDisk": "1.5 GiB",
+    "hatsBuilder": "hats-import v0.10.4, hats v0.10.4"
+  }
+}
